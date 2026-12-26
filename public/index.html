@@ -13,7 +13,7 @@
 .poweralert{position:absolute;left:50%;top:82px;transform:translateX(-50%);z-index:8;text-align:center;display:none}.poweralert.show{display:block}.poweralert strong{display:block;background:#b52d3a;color:white;padding:8px 16px;font-size:11px;letter-spacing:3px}.poweralert span{display:block;margin-top:6px;color:#ffb0a8;font-size:10px;text-shadow:0 1px 4px #000}
 .blackout{position:absolute;inset:0;background:#000;z-index:4;opacity:0;pointer-events:none}.blackout.show{opacity:.94}.flashlight{position:absolute;left:50%;top:50%;width:180px;height:180px;transform:translate(-50%,-50%);border-radius:50%;box-shadow:0 0 80px 55px rgba(170,210,255,.12);pointer-events:none;z-index:5;display:none}.flashlight.show{display:block}
 .crosshair{position:absolute;left:50%;top:50%;width:8px;height:8px;border:1px solid rgba(200,225,255,.7);border-radius:50%;transform:translate(-50%,-50%);z-index:3}.mission{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:7;background:rgba(7,12,18,.9);border:1px solid #3f5568;padding:8px 14px;font-size:10px;display:none}.mission.show{display:block}
-@media(max-width:700px){.console{width:calc(100% - 36px)}.status span:nth-child(n+3){display:none}.topbar{left:8px;right:8px}.bottom{left:8px}.camlabel{left:8px}.console{right:8px}.openconsole{right:8px}}
+@media(max-width:700px){.console{width:calc(100% - 36px);bottom:72px}.status span:nth-child(n+3){display:none}.topbar{left:8px;right:8px}.bottom{left:8px;bottom:8px}.camlabel{left:8px;bottom:64px}.console{right:8px}.openconsole{right:8px}}
 </style></head>
 <body><div id="app">
 <div class="topbar"><div class="brand mono">SCP // <b>8000</b></div><div class="status mono"><span>SITE-64</span><span class="on" id="power">● POWER STABLE</span><span>SHIFT 03</span></div></div>
@@ -24,4 +24,4 @@
 <button class="btn openconsole" id="openconsole">☷ ABRIR REGISTRO</button>
 <div class="bottom"><button class="btn primary" id="missionbtn">IR A LAS CELDAS</button><button class="btn" id="camleft">◀ CÁMARA</button><button class="btn" id="camright">CÁMARA ▶</button></div><div class="mission" id="mission">MISIÓN // Contención: <b id="targetname">SCP-049</b></div>
 </div>
-<script type="module" src="/game.js"></script></body></html>
+<script type="module" src="/game.js?v=20261226-2"></script></body></html>
